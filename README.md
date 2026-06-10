@@ -1,8 +1,9 @@
+
 # Trunkly
 
-Trunkly — the brand repository for the Trunkline project.
+Branchless VCS for continuous delivery — brand repo and CLI placeholder.
 
-This repository contains branding and the initial CLI placeholder for the `trunk` command.
+This repository holds the Trunkly brand assets and a minimal `trunk` CLI placeholder used to reserve the namespace.
 
 Getting started
 
