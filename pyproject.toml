@@ -1,0 +1,12 @@
+[tool.poetry]
+name = "trunk"
+version = "0.1.0"
+description = "Trunkly CLI placeholder"
+authors = ["Trunkly contributors <noreply@trunkly.example>"]
+
+[tool.poetry.scripts]
+trunk = "bin.trunk:main"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

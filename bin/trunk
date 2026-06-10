@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+"""Trunkly CLI placeholder - `trunk` command
+
+This is a minimal placeholder implementation to reserve the CLI namespace.
+"""
+import argparse
+
+
+def main():
+    parser = argparse.ArgumentParser(prog='trunk', description='Trunkly CLI placeholder')
+    parser.add_argument('--version', action='version', version='0.1.0')
+    parser.add_argument('command', nargs='?', default='help')
+    args = parser.parse_args()
+
+    if args.command in ('help', None):
+        parser.print_help()
+    else:
+        print(f'Placeholder: received command "{args.command}"')
+
+
+if __name__ == '__main__':
+    main()
